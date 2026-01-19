@@ -1,0 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Outfit", sans-serif;
+  }
+}
+
+@theme {
+  --font-dancing: "Dancing Script", "cursive";
+}
+
+@keyframes slowPumpMoveLR {
+  0% {
+    transform: translateX(0) scale(1);
+  }
+  25% {
+    transform: translateX(15px) scale(1.03);
+  }
+  50% {
+    transform: translateX(30px) scale(1);
+  }
+  75% {
+    transform: translateX(15px) scale(1.03);
+  }
+  100% {
+    transform: translateX(0) scale(1);
+  }
+}
+
+.animate-slowPumpMoveLR {
+  animation: slowPumpMoveLR 6s ease-in-out infinite;
+}
